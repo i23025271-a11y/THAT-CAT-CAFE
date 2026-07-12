@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>That Cat Cafe</title>
+
+    <!-- Google Fonts: Poppins + Open Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header and primary navigation -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a class="logo" href="#home" aria-label="That Cat Cafe home">
+                <img src="images/logo.png" alt="That Cat Cafe logo" class="logo-image">
+                <span>That Cat Cafe</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#cats">Cats</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero section -->
+        <section class="hero" id="home">
+            <div class="hero-image" role="img" aria-label="Cozy cat cafe interior with coffee and cats"></div>
+            <div class="hero-content">
+                <p class="eyebrow">Coffee. Comfort. Cat cuddles.</p>
+                <h1>Relax. Sip. Purr.</h1>
+                <p>Enjoy handcrafted coffee, delicious treats, and quality time with our lovely resident cats.</p>
+                <a class="btn btn-primary" href="#contact">Book a Visit</a>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section class="section about-section" id="about">
+            <div class="about-grid">
+                <div class="about-media" id="aboutMedia">
+                    <img src="images/about us.png" alt="Cafe table with drinks and a relaxed cat">
+                    <div class="about-play-icon" aria-hidden="true">▶</div>
+                    <div class="about-video-shell">
+                        <iframe
+                            id="aboutVideo"
+                            class="about-video"
+                            src="https://www.youtube-nocookie.com/embed/4JfeIc4Kf7I?mute=1&controls=0&rel=0&playsinline=1&modestbranding=1&showinfo=0&autohide=1"
+                            title=""
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            allowfullscreen
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                        ></iframe>
+                    </div>
+                </div>
+
+                <div class="section-copy">
+                    <p class="eyebrow">About us</p>
+                    <h2>A calm little corner for coffee lovers and cat people.</h2>
+                    <p>That Cat Cafe blends specialty drinks, homemade desserts, and a thoughtful cat lounge experience. Every visit helps support the care, enrichment, and adoption journey of our resident cats.</p>
+                    <a class="text-link" href="#cats">Meet our cats <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cat cards section -->
+        <section class="section cats-section" id="cats">
+            <div class="section-heading">
+                <p class="eyebrow">Resident friends</p>
+                <h2>Meet Our Cats</h2>
+                <p>Each cat has their own personality, favorite nap spot, and preferred level of attention.</p>
+            </div>
+
+            <div class="cat-grid">
+                <article class="card cat-card">
+                    <img src="images/bug.jpeg" alt="Bug the cafe cat">
+                    <h3>Bug</h3>
+                    <p>Gentle lap expert</p>
+                </article>
+
+                <article class="card cat-card">
+                    <img src="images/Luna.jpeg" alt="Luna the cafe cat">
+                    <h3>Luna</h3>
+                    <p>Window watcher</p>
+                </article>
+
+                <article class="card cat-card">
+                    <img src="images/Oreo.jpg" alt="Oreo the cafe cat">
+                    <h3>Oreo</h3>
+                    <p>Snack supervisor</p>
+                </article>
+
+                <article class="card cat-card">
+                    <img src="images/peanut.jpeg" alt="peanut the cafe cat">
+                    <h3>peanut</h3>
+                    <p>Playtime captain</p>
+                </article>
+
+                <article class="card cat-card">
+                    <img src="images/Inori.jpg" alt="Inori the cafe cat">
+                    <h3>Inori</h3>
+                    <p>Quiet companion</p>
+                </article>
+
+                <article class="card cat-card">
+                    <img src="images/Cocoa.jpg" alt="Cocoa the cafe cat">
+                    <h3>Cocoa</h3>
+                    <p>Soft blanket fan</p>
+                </article>
+            </div>
+
+            <div class="center-action">
+                <a class="btn btn-secondary" href="cats.html">View More Cats</a>
+            </div>
+        </section>
+
+        <!-- Menu section -->
+        <section class="section menu-section" id="menu">
+            <div class="section-heading">
+                <p class="eyebrow">Fresh from the counter</p>
+                <h2>Our Menu</h2>
+                <p>Comforting drinks and treats made for slow mornings, study breaks, and relaxed visits.</p>
+            </div>
+
+            <div class="menu-tabs" aria-label="Menu categories">
+                <button class="menu-tab active" type="button" data-menu="coffee">Coffee</button>
+                <button class="menu-tab" type="button" data-menu="tea">Tea</button>
+                <button class="menu-tab" type="button" data-menu="desserts">Desserts</button>
+                <button class="menu-tab" type="button" data-menu="snacks">Snacks</button>
+                <button class="menu-tab" type="button" data-menu="staple">Staple Food</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid">
+                <article class="card menu-card">
+                    <img src="images/Honey Latte.jpg" alt="Honey Latte">
+                    <h3>Honey Latte</h3>
+                    <p>RM 8.50</p>
+                </article>
+
+                <article class="card menu-card">
+                    <img src="images/Matcha Cloud.jpg" alt="Matcha Cloud">
+                    <h3>Matcha Cloud</h3>
+                    <p>RM 8.50</p>
+                </article>
+
+                <article class="card menu-card">
+                    <img src="images/Cappuccino.jpg" alt="Cappuccino">
+                    <h3>Cappuccino</h3>
+                    <p>RM 7.50</p>
+                </article>
+
+                <article class="card menu-card">
+                    <img src="images/Mocha.jpg" alt="Mocha">
+                    <h3>Mocha</h3>
+                    <p>RM 12.50</p>
+                </article>
+            </div>
+
+            <div class="center-action">
+                <a class="btn btn-primary" href="#contact">View Full Menu</a>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">Visit us</p>
+                <h2>Contact Us</h2>
+            </div>
+
+            <div class="contact-grid">
+                <article class="contact-item">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <h3>Address</h3>
+                    <p>18 Jalan Purrfect,<br>Kuala Lumpur, Malaysia</p>
+                </article>
+
+                <article class="contact-item">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    <h3>Phone</h3>
+                    <p><a href="tel:+60312345678">+60 3-1234 5678</a></p>
+                </article>
+
+                <article class="contact-item">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    <h3>Email</h3>
+                    <p><a href="mailto:hello@thatcatcafe.com">hello@thatcatcafe.com</a></p>
+                </article>
+
+                <article class="contact-item">
+                    <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                    <h3>Opening Hours</h3>
+                    <p>Mon - Sun<br>10:00 AM - 9:00 PM</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p>&copy; 2026 That Cat Cafe. All rights reserved.</p>
+
+        <div class="social-links" aria-label="Social media links">
+            <a href="#" aria-label="Visit our Facebook page"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Visit our Instagram page"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Visit our TikTok page"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        const menuItems = {
+            coffee: [
+                { name: "Honey Latte", price: "RM 8.50", image: "images/Honey Latte.jpg", alt: "Honey Latte" },
+                { name: "Matcha Cloud", price: "RM 8.50", image: "images/Matcha Cloud.jpg", alt: "Matcha Cloud" },
+                { name: "Cappuccino", price: "RM 7.50", image: "images/Cappuccino.jpg", alt: "Cappuccino" },
+                { name: "Mocha", price: "RM 12.50", image: "images/Mocha.jpg", alt: "Mocha" }
+            ],
+            tea: [
+                { name: "Jasmine Green Tea", price: "RM 5.50", image: "images/Jasmine Green Tea.jpg", alt: "Jasmine Green Tea" },
+                { name: "Peach Iced Tea", price: "RM 6.00", image: "images/Peach Iced Tea.jpg", alt: "Peach Iced Tea" },
+                { name: "Earl Grey Milk Tea", price: "RM 8.50", image: "images/Earl Grey Milk Tea.jpg", alt: "Earl Grey Milk Tea" },
+                { name: "Lemon Tea", price: "RM 5.50", image: "images/Lemon Tea.jpg", alt: "Lemon Tea" }
+            ],
+            desserts: [
+                { name: "Swiss Roll", price: "RM 10.50", image: "images/Swiss roll.avif", alt: "Swiss Roll" },
+                { name: "Matcha Brownie", price: "RM 12.00", image: "images/Matcha Brownie.jpg", alt: "Matcha Brownie" },
+                { name: "Strawberry Waffle", price: "RM 9.00", image: "images/Strawberry Waffle.jpg", alt: "Strawberry Waffle" },
+                { name: "Cheesecake Slice", price: "RM 11.50", image: "images/Cheesecake Slice.jpg", alt: "Cheesecake Slice" }
+            ],
+            snacks: [
+                { name: "Truffle Fries", price: "RM 6.50", image: "images/Truffle Fries.jpg", alt: "Truffle Fries" },
+                { name: "Chicken Nuggets", price: "RM 7.50", image: "images/Chicken Nuggets 2.avif", alt: "Chicken Nuggets" }
+            ],
+            staple: [
+                { name: "BBQ Chicken Floss Pizza", price: "RM 15.00", image: "images/BBQ Chicken Floss Pizza.png", alt: "BBQ Chicken Floss Pizza" },
+                { name: "Creamy Pasta", price: "RM 12.00", image: "images/Creamy Pasta.jpeg", alt: "Creamy Pasta" },
+                { name: "Egg Fried Rice", price: "RM 9.50", image: "images/Egg Fried Rice.jpg", alt: "Egg Fried Rice" },
+                { name: "Salad", price: "RM 6.50", image: "images/salad.jpg", alt: "Salad" }
+            ]
+        };
+
+        const menuGrid = document.querySelector("#menuGrid");
+        const menuTabs = document.querySelectorAll(".menu-tab");
+
+        function renderMenu(category) {
+            if (category === "snacks") {
+                menuGrid.classList.add("menu-grid-snacks");
+            } else {
+                menuGrid.classList.remove("menu-grid-snacks");
+            }
+
+            menuGrid.innerHTML = menuItems[category].map((item) => {
+                const cardClass = item.name === "Chicken Nuggets" ? "card menu-card chicken-nuggets-card" : "card menu-card";
+                return `
+                    <article class="${cardClass}">
+                        <img src="${item.image}" alt="${item.alt}">
+                        <h3>${item.name}</h3>
+                        <p>${item.price}</p>
+                    </article>
+                `;
+            }).join("");
+        }
+
+        menuTabs.forEach((tab) => {
+            tab.addEventListener("click", () => {
+                menuTabs.forEach((button) => button.classList.remove("active"));
+                tab.classList.add("active");
+                renderMenu(tab.dataset.menu);
+            });
+        });
+    </script>
+<script src="about-video.js"></script>
+    </body>
+</html>
